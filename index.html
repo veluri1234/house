@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Property</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+</head>
+
+<body>
+
+  <div class="heading-item">
+    <h1 class="heading">Property</h1>
+  </div>
+  <div class="icon-toolbar">
+    <div class="icon-button">
+      <i class="fas fa-external-link-alt"></i>
+    </div>
+    <div class="icon-button">
+      <i class="fas fa-arrow-down"></i>
+    </div>
+    <div class="icon-button">
+      <i class="fas fa-times"></i>
+    </div>
+  </div>
+  <!-- <div class="icon-toolbar">
+  <div class="icon-button">
+    <a href="https://untree.co/" target="_blank">
+      <i class="fas fa-times"></i>
+  <div class="icon-button">
+    <a href="https://untree.co/downloads/property.zip" download>
+      <i class="fas fa-arrow-down"></i>
+    </a>
+  </div>
+  <div class="icon-button" onclick="window.open('https://untree.co/', '_blank')">
+    <i class="fas fa-times"></i>
+  </div>
+</div> -->
+
+
+  <br />
+
+  <nav class="main-navbar">
+    <div class="nav-container">
+      <div class="nav-logo">Property</div>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Properties</a></li>
+          <li><a href="#">Services</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </nav>
+
+  <br />
+  <br />
+  <br />
+  <br />
+  <br />
+  <br />
+
+  <div class="hero-section">
+    <h1 class="hero-heading">Easiest way to find your dream home</h1>
+
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Search by Zip Code or City (e.g., New York)" />
+      <button onclick="performSearch()">Search</button>
+    </div>
+  </div>
+
+  <script>
+    function performSearch() {
+      const query = document.getElementById("searchInput").value.trim().toLowerCase();
+
+      if (query === "") {
+        alert("Please enter a city or zip code.");
+        return;
+      }
+
+      if (query === "new york" || query === "10001") {
+        alert("Showing results for New York");
+      } else {
+        alert("No results found for: " + query);
+      }
+    }
+  </script>
+  <h1 class="hero-heading2">Popular Properties</h1>
+  <div class="button-wrapper">
+    <div class="button-container1">
+
+      <a href="https://untree.co/demos/property/#" target="_blank" rel="noopener noreferrer">
+        <button class="nav-button1">View all Properties</button>
+      </a>
+
+    </div>
+    <div class="property-listings-container">
+      <div class="property-card">
+        <img src="https://untree.co/demos/property/images/img_1.jpg" alt="Property Image 1" class="property-image">
+        <div class="property-details">
+          <div class="price">$1,291,000</div>
+          <div class="address">5232 California Fake, Ave. 21BC</div>
+          <div class="location">California, USA</div>
+          <div class="features">
+            <span class="beds">2 beds</span>
+            <span class="baths">2 baths</span>
+          </div>
+          <button class="details-button">See details</button>
+        </div>
+      </div>
+
+      <div class="property-card">
+        <img src="https://untree.co/demos/property/images/img_7.jpg" alt="Property Image 2" class="property-image">
+        <div class="property-details">
+          <div class="price">$1,291,000</div>
+          <div class="address">5232 California Fake, Ave. 21BC</div>
+          <div class="location">California, USA</div>
+          <div class="features">
+            <span class="beds">2 beds</span>
+            <span class="baths">2 baths</span>
+          </div>
+          <button class="details-button">See details</button>
+        </div>
+      </div>
+
+      <div class="property-card">
+        <img src="https://untree.co/demos/property/images/img_8.jpg" alt="Property Image 3" class="property-image">
+        <div class="property-details">
+          <div class="price">$1,291,000</div>
+          <div class="address">5232 California Fake, Ave. 21BC</div>
+          <div class="location">California, USA</div>
+          <div class="features">
+            <span class="beds">2 beds</span>
+            <span class="baths">2 baths</span>
+          </div>
+          <button class="details-button">See details</button>
+        </div>
+      </div>
+    </div>
+    <div class="button-wrapper2">
+      <div class="button-container2">
+        <button class="nav-button2">Prev</button>
+        <button class="nav-button2">Next</button>
+      </div>
+    </div>
+
+    <div class="carousel-container">
+      <h1 class="hero-heading1">Customer Says</h1>
+      <div class="button-wrapper">
+        <div class="button-container">
+          <button class="nav-button">Prev</button>
+          <button class="nav-button">Next</button>
+        </div>
+      </div>
+
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <div class="agents-container">
+            <div class="agent-card">
+              <img src="https://untree.co/demos/property/images/person_1-min.jpg" alt="James Doe" class="agent-photo">
+              <i class="fa-solid fa-star" style="color: #eac439;"></i>
+              <i class="fa-solid fa-star" style="color: #eac439;"></i>
+              <i class="fa-solid fa-star" style="color: #eac439;"></i>
+              <i class="fa-solid fa-star" style="color: #eac439;"></i>
+              <i class="fa-solid fa-star" style="color: #eac439;"></i>
+              <h2>James Doe</h2>
+
+              <p class="agent-description">“Far far away, behind the word <br />mountains, far from the countries
+                <br />Vokalia and Consonantia, there live the <br />blind texts. Separated they live in<br />
+                Bookmarksgrove right at the coast of<br /> the Semantics, a large language ocean.”</p>
+              <div class="social-icons">
+                <h3 class="social-icons">Designer, Co-founder</h3>
+              </div>
+            </div>
+
+            <div class="agent-card">
+              <img src="https://untree.co/demos/property/images/person_2-min.jpg" alt="Jean Smith" class="agent-photo">
+              <i class="fa-solid fa-star" style="color: #eac439;"></i>
+              <i class="fa-solid fa-star" style="color: #eac439;"></i>
+              <i class="fa-solid fa-star" style="color: #eac439;"></i>
+              <i class="fa-solid fa-star" style="color: #eac439;"></i>
+              <i class="fa-solid fa-star" style="color: #eac439;"></i>
+              <h2>Mike Houston</h2>
+              <p class="agent-description">“Far far away, behind the word <br />mountains, far from the countries
+                <br />Vokalia and Consonantia, there live the <br />blind texts. Separated they live in<br />
+                Bookmarksgrove right at the coast of<br /> the Semantics, a large language ocean.”</p>
+              <div class="social-icons">
+                <h3 class="social-icons">Designer, Co-founder</h3>
+              </div>
+            </div>
+
+            <div class="agent-card">
+              <img src="https://untree.co/demos/property/images/person_3-min.jpg" alt="Alicia Huston"
+                class="agent-photo">
+              <i class="fa-solid fa-star" style="color: #eac439;"></i>
+              <i class="fa-solid fa-star" style="color: #eac439;"></i>
+              <i class="fa-solid fa-star" style="color: #eac439;"></i>
+              <i class="fa-solid fa-star" style="color: #eac439;"></i>
+              <i class="fa-solid fa-star" style="color: #eac439;"></i>
+              <h2>Cameron Webster</h2>
+              <p class="agent-description">“Far far away, behind the word <br />mountains, far from the countries
+                <br />Vokalia and Consonantia, there live the <br />blind texts. Separated they live in<br />
+                Bookmarksgrove right at the coast of<br /> the Semantics, a large language ocean.”</p>
+              <div class="social-icons">
+                <h3 class="social-icons">Designer, Co-founder</h3>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="agents-container">
+            <div class="agent-card">
+              <img src="https://untree.co/demos/property/images/person_2-min.jpg" alt="John Smith" class="agent-photo">
+              <i class="fa-solid fa-star" style="color: #eac439;"></i>
+              <i class="fa-solid fa-star" style="color: #eac439;"></i>
+              <i class="fa-solid fa-star" style="color: #eac439;"></i>
+              <i class="fa-solid fa-star" style="color: #eac439;"></i>
+              <i class="fa-solid fa-star" style="color: #eac439;"></i>
+              <h2>Dave Smith</h2>
+              <p class="agent-description">“Far far away, behind the word <br />mountains, far from the countries
+                <br />Vokalia and Consonantia, there live the <br />blind texts. Separated they live in<br />
+                Bookmarksgrove right at the coast of<br /> the Semantics, a large language ocean.”</p>
+              <div class="social-icons">
+                <h3 class="social-icons">Designer, Co-founder</h3>
+              </div>
+
+            </div>
+
+            <div class="agent-card">
+              <img src="https://untree.co/demos/property/images/person_1-min.jpg" alt="James Doe" class="agent-photo">
+              <i class="fa-solid fa-star" style="color: #eac439;"></i>
+              <i class="fa-solid fa-star" style="color: #eac439;"></i>
+              <i class="fa-solid fa-star" style="color: #eac439;"></i>
+              <i class="fa-solid fa-star" style="color: #eac439;"></i>
+              <i class="fa-solid fa-star" style="color: #eac439;"></i>
+              <h2>James Doe</h2>
+
+              <p class="agent-description">“Far far away, behind the word <br />mountains, far from the countries
+                <br />Vokalia and Consonantia, there live the <br />blind texts. Separated they live in<br />
+                Bookmarksgrove right at the coast of<br /> the Semantics, a large language ocean.”</p>
+              <div class="social-icons">
+                <h3 class="social-icons">Designer, Co-founder</h3>
+              </div>
+            </div>
+
+            <div class="agent-card">
+              <img src="https://untree.co/demos/property/images/person_6-min.jpg" alt="Mike Johnson"
+                class="agent-photo">
+
+              <i class="fa-solid fa-star" style="color: #eac439;"></i>
+              <i class="fa-solid fa-star" style="color: #eac439;"></i>
+              <i class="fa-solid fa-star" style="color: #eac439;"></i>
+              <i class="fa-solid fa-star" style="color: #eac439;"></i>
+              <i class="fa-solid fa-star" style="color: #eac439;"></i>
+              <h2>Mike Johnson</h2>
+
+              <p class="agent-description">“Far far away, behind the word <br />mountains, far from the countries
+                <br />Vokalia and Consonantia, there live the <br />blind texts. Separated they live in<br />
+                Bookmarksgrove right at the coast of<br /> the Semantics, a large language ocean.”</p>
+              <div class="social-icons">
+                <h3 class="social-icons">Designer, Co-founder</h3>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="carousel-indicators">
+        <div class="indicator-dot active" data-index="0"></div>
+        <div class="indicator-dot" data-index="1"></div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+
+    <div style="max-width: 2000px; margin: auto;">
+      <section class="features-section">
+        <div class="feature-box">
+          <img src="https://img.icons8.com/ios/64/real-estate.png" alt="Our Properties" />
+          <h3>Our Properties</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptates, accusamus.</p>
+          <a href="#" class="learn-more">Learn More</a>
+        </div>
+        <div class="feature-box">
+          <img src="https://img.icons8.com/ios/64/building.png" alt="Property for Sale" />
+          <h3>Property for Sale</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptates, accusamus.</p>
+          <a href="#" class="learn-more">Learn More</a>
+        </div>
+        <div class="feature-box">
+          <img src="https://img.icons8.com/ios-filled/50/000000/real-estate-agent.png" alt="Real Estate Agent" />
+          <h3>Real Estate Agent</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptates, accusamus.</p>
+          <a href="#" class="learn-more">Learn More</a>
+        </div>
+        <div class="feature-box">
+          <img src="https://unpkg.com/openmoji@14.0.0/color/svg/1F3E0.svg" alt="House Icon" width="500" height="500" />
+
+
+          <h3>House for Sale</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptates, accusamus.</p>
+          <a href="#" class="learn-more">Learn More</a>
+        </div>
+      </section>
+    </div>
+    <div class="content-container">
+      <h1>Let's find home that's <br /> perfect for you</h1>
+      <p class="subtitle">
+        Lorem ipsum dolor sit amet consectetur adipisicing
+        <br /> elit. Numquam enim pariatur similique debitis vel nisi
+        <br /> rqui reprehenderit.
+      </p>
+    </div>
+    <div class="container">
+      <div class="left-section">
+        <div class="feature">
+          <i class="fas fa-home icon"></i>
+          <div>
+            <h3>2M Properties</h3>
+            <p>Lorem ipsum dolor sit amet<br /> consectetur adipisicing elit. <br />Nostrum iste.</p>
+          </div>
+        </div>
+        <div class="feature">
+          <i class="fas fa-user icon"></i>
+          <div>
+            <h3>Top Rated Agents</h3>
+            <p>Lorem ipsum dolor sit amet <br />consectetur adipisicing elit.<br /> Nostrum iste.</p>
+          </div>
+        </div>
+        <div class="feature">
+          <i class="fas fa-shield-alt icon"></i>
+          <div>
+            <h3>Legit Properties</h3>
+            <p>Lorem ipsum dolor sit amet <br />consectetur adipisicing elit.<br /> Nostrum iste.</p>
+          </div>
+        </div>
+      </div>
+      <br />
+      <br />
+      <div class="right-section">
+        <img src="https://untree.co/demos/property/images/hero_bg_3.jpg" alt="Property Image" />
+      </div>
+    </div>
+
+    <section class="stats-section">
+      <div class="stat-box">
+        <h2>3,298</h2>
+        <p># of Buy Properties</p>
+      </div>
+      <div class="stat-box">
+        <h2>2,181</h2>
+        <p># of Sell Properties</p>
+      </div>
+      <div class="stat-box">
+        <h2>9,316</h2>
+        <p># of All Properties</p>
+      </div>
+      <div class="stat-box">
+        <h2 class="highlight">7,191</h2>
+        <p class="highlight"># of Agents</p>
+      </div>
+    </section>
+
+    <section class="join-section">
+      <h2 class="join-title">Be a part of our growing real state agents</h2>
+      <button class="apply-button">Apply for Real Estate agent</button>
+    </section>
+
+    <div class="content-container">
+      <h1>Our Agents</h1>
+      <p class="subtitle">
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+        <br /> Numquam enim pariatur similique debitis vel nisi qui
+        <br /> reprehenderit totam? Quod maiores.
+      </p>
+    </div>
+    <div class="agents-container">
+      <div class="agent-card">
+        <img src="https://untree.co/demos/property/images/person_1-min.jpg" alt="James Doe" class="agent-photo">
+        <h2>James Doe</h2>
+        <p class="agent-title">Real Estate Agent</p>
+        <p class="agent-description">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        <div class="social-icons">
+          <div class="social-icon"><i class="fa-brands fa-twitter"></i></div>
+          <div class="social-icon"><i class="fa-brands fa-facebook-f"></i></div>
+          <div class="social-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+          <div class="social-icon"><i class="fa-brands fa-pinterest"></i></div>
+        </div>
+      </div>
+
+      <div class="agent-card">
+        <img src="https://untree.co/demos/property/images/person_2-min.jpg" alt="Jean Smith" class="agent-photo">
+        <h2>Jean Smith</h2>
+        <p class="agent-title">Real Estate Agent</p>
+        <p class="agent-description">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        <div class="social-icons">
+          <div class="social-icon"><i class="fa-brands fa-twitter"></i></div>
+          <div class="social-icon"><i class="fa-brands fa-facebook-f"></i></div>
+          <div class="social-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+          <div class="social-icon"><i class="fa-brands fa-pinterest"></i></div>
+        </div>
+      </div>
+
+      <div class="agent-card">
+        <img src="https://untree.co/demos/property/images/person_3-min.jpg" alt="Alicia Huston" class="agent-photo">
+        <h2>Alicia Huston</h2>
+        <p class="agent-title">Real Estate Agent</p>
+        <p class="agent-description">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        <div class="social-icons">
+          <div class="social-icon"><i class="fa-brands fa-twitter"></i></div>
+          <div class="social-icon"><i class="fa-brands fa-facebook-f"></i></div>
+          <div class="social-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+          <div class="social-icon"><i class="fa-brands fa-pinterest"></i></div>
+        </div>
+      </div>
+    </div>
+
+
+    <section class="footer-container">
+      <div class="footer-column">
+        <h3 class="contact-title">CONTACT</h3>
+        <p class="contact-address">43 Raymouth Rd. Baltemoer, London 3910</p>
+        <a href="tel:+11234567890" class="contact-link">+1(123)-456-7890</a><br />
+        <a href="tel:+11234567890" class="contact-link">+1(123)-456-7890</a><br />
+        <a href="mailto:info@mydomain.com" class="contact-link">info@mydomain.com</a>
+      </div>
+
+      <div class="footer-column">
+        <h4>SOURCES</h4>
+        <ul>
+          <li>About us</li>
+          <li>Services</li>
+          <li>Vision</li>
+          <li>Mission</li>
+          <li>Terms</li>
+          <li>Privacy</li>
+          <li>Partners</li>
+          <li>Business</li>
+          <li>Careers</li>
+          <li>Blog</li>
+          <li>FAQ</li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>LINKS</h4>
+        <ul>
+          <li>Our Vision</li>
+          <li>About us</li>
+          <li>Contact us</li>
+        </ul>
+        <div class="social-icons">
+          <div class="social-icon"><i class="fa-brands fa-twitter"></i></div>
+          <div class="social-icon"><i class="fa-brands fa-facebook-f"></i></div>
+          <div class="social-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+          <div class="social-icon"><i class="fa-brands fa-pinterest"></i></div>
+        </div>
+
+      </div>
+    </section>
+
+    <div class="footer-section">
+      <footer class="site-footer">
+        <p>&copy; 2025 Property. All rights reserved.- Designed with llove by <a href="https://untree.co"
+            target="_blank">Untree.co</a></p>
+      </footer>
+</body>
+
+</html>
